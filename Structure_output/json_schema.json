@@ -1,0 +1,41 @@
+{
+    "title": "Review Schema",
+    "type": "object",
+    "properties": {
+        "key_themes": {
+        "type": "array",
+        "items": {
+            "type": "string"
+        },
+        "description": "Write down all the key theme discussed in the review in the list."
+        },
+        "summary": {
+        "type": "string",
+        "description": "A brief summary of the review"
+        },
+        "sentiment": {
+        "type": "string",
+        "enum": ["pos", "neg"],
+        "description": "The sentiment of the review"
+        },
+        "pros": {
+        "type": ["array", "null"],
+        "items": {
+            "type": "string"
+        },
+        "description": "Write down all the pros inside the list"
+        },
+        "cons": {
+        "type": ["array", "null"],
+        "items": {
+            "type": "string"
+        },
+        "description": "Write down all the cons inside the list"
+        },
+        "name": {
+        "type": ["string", "null"],
+        "description": "Name of the reviewer"
+        }
+    },
+    "required": ["key_themes", "summary", "sentiment"]
+}
